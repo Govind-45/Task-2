@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,9 @@
 
     <link rel="stylesheet" href="style2.css">
 
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
 
     <!-- Navbar -->
@@ -23,8 +24,13 @@
             <h1>Medium</h1>
 
             <div class="search-box">
+
                 <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" placeholder="Search">
+
+                <input type="text" id="searchInput" placeholder="Search">
+
+                <div id="suggestions"></div>
+
             </div>
 
         </div>
@@ -42,6 +48,9 @@
 
             <div class="profile">
                 G
+                <button id="darkBtn">
+                    🌙
+                </button>
             </div>
 
         </div>
@@ -124,6 +133,13 @@
                         ⭐ 4.8K &nbsp;&nbsp;
                         💬 112 &nbsp;&nbsp;
                         🔁 45
+                        <button class="likeBtn">
+                            ❤️ Like
+                        </button>
+
+                        <span class="count">
+                            0
+                        </span>
                     </div>
 
                 </div>
@@ -155,10 +171,18 @@
                     </p>
 
                     <div class="stats">
-                        ⭐ 2.9K &nbsp;&nbsp;
-                        💬 76 &nbsp;&nbsp;
-                        🔁 28
+                        ⭐ 4.8K &nbsp;&nbsp;
+                        💬 112 &nbsp;&nbsp;
+                        🔁 45
                     </div>
+
+                    <button class="likeBtn">
+                        ❤️ Like
+                    </button>
+
+                    <span class="count">
+                        0
+                    </span>
 
                 </div>
 
@@ -169,60 +193,90 @@
             </div>
             <hr>
 
-<div class="post">
-    <div class="post-text">
-        <p class="author">Riya Sharma • Jun 8</p>
-        <h2>How Learning Java Improved My Problem Solving Skills</h2>
-        <p class="desc">
-            Java helped me understand object oriented programming and build stronger logical thinking.
-        </p>
-        <div class="stats">
-            ⭐ 3.2K &nbsp;&nbsp; 💬 92 &nbsp;&nbsp; 🔁 34
-        </div>
-    </div>
+            <div class="post">
+                <div class="post-text">
+                    <p class="author">Riya Sharma • Jun 8</p>
+                    <h2>How Learning Java Improved My Problem Solving Skills</h2>
+                    <p class="desc">
+                        Java helped me understand object oriented programming and build stronger logical thinking.
+                    </p>
+                    <div class="stats">
+                        ⭐ 4.8K &nbsp;&nbsp;
+                        💬 112 &nbsp;&nbsp;
+                        🔁 45
+                    </div>
 
-    <div class="post-image">
-        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600">
-    </div>
-</div>
+                    <button class="likeBtn">
+                        ❤️ Like
+                    </button>
 
-<hr>
+                    <span class="count">
+                        0
+                    </span>
+                </div>
 
-<div class="post">
-    <div class="post-text">
-        <p class="author">Tech with Anshu • Jun 6</p>
-        <h2>Understanding Database Concepts for Beginners</h2>
-        <p class="desc">
-            Databases are used to store and manage information efficiently in modern applications.
-        </p>
-        <div class="stats">
-            ⭐ 2.1K &nbsp;&nbsp; 💬 61 &nbsp;&nbsp; 🔁 19
-        </div>
-    </div>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600">
+                </div>
+            </div>
 
-    <div class="post-image">
-        <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600">
-    </div>
-</div>
+            <hr>
 
-<hr>
+            <div class="post">
+                <div class="post-text">
+                    <p class="author">Tech with Anshu • Jun 6</p>
+                    <h2>Understanding Database Concepts for Beginners</h2>
+                    <p class="desc">
+                        Databases are used to store and manage information efficiently in modern applications.
+                    </p>
+                    <div class="stats">
+                        ⭐ 4.8K &nbsp;&nbsp;
+                        💬 112 &nbsp;&nbsp;
+                        🔁 45
+                    </div>
 
-<div class="post">
-    <div class="post-text">
-        <p class="author">Govind Joshi • Jun 3</p>
-        <h2>Why Responsive Web Design Matters in 2026</h2>
-        <p class="desc">
-            Responsive websites provide a better experience on mobile phones, tablets and desktops.
-        </p>
-        <div class="stats">
-            ⭐ 5.1K &nbsp;&nbsp; 💬 128 &nbsp;&nbsp; 🔁 52
-        </div>
-    </div>
+                    <button class="likeBtn">
+                        ❤️ Like
+                    </button>
 
-    <div class="post-image">
-        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600">
-    </div>
-</div>
+                    <span class="count">
+                        0
+                    </span>
+                </div>
+
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600">
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="post">
+                <div class="post-text">
+                    <p class="author">Govind Joshi • Jun 3</p>
+                    <h2>Why Responsive Web Design Matters in 2026</h2>
+                    <p class="desc">
+                        Responsive websites provide a better experience on mobile phones, tablets and desktops.
+                    </p>
+                    <div class="stats">
+                        ⭐ 4.8K &nbsp;&nbsp;
+                        💬 112 &nbsp;&nbsp;
+                        🔁 45
+                    </div>
+
+                    <button class="likeBtn">
+                        ❤️ Like
+                    </button>
+
+                    <span class="count">
+                        0
+                    </span>
+                </div>
+
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600">
+                </div>
+            </div>
 
         </div>
 
@@ -260,6 +314,7 @@
         </div>
 
     </div>
-
+    <script src="script.js"></script>
 </body>
+
 </html>
